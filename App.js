@@ -1,20 +1,28 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, Text, StyleSheet, View } from "react-native";
+import CreateGoalFlow from "./src/screens/CreateGoalFlow";
+import WeekGoalCard from "./src/components/goalCard/WeekGoalCard";
+import BaseGoalCard from "./src/components/goalCard/BaseGoalCard";
+import CumulativeGoalCard from "./src/components/goalCard/CumulativeGoalCard";
+
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View style={styles.body}>
+      
+    {/* <WeekGoalCard/> */}
+    {/* <BaseGoalCard/> */}
+    <CumulativeGoalCard/>
+      
+
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
+    body: {
+      flex: 1,
+      backgroundColor: "#FCF6EB",
+      alignItems: "center",
+      marginTop: 50, /* ! SE DEBE ARREGLAR!! */
+    }
 });
